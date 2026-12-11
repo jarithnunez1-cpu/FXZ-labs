@@ -1,0 +1,6 @@
+{
+  "name": "FXZ Labs",
+  "description": "Desarrollo de software, agentes de IA, páginas web y automatizaciones en Santa Cruz, Bolivia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
